@@ -2,7 +2,7 @@
 
 A real-time, browser-based WebGL renderer that simulates the visual appearance of a **Schwarzschild black hole** using null-geodesic ray tracing. The camera is positioned at a **30° tilt**, allowing you to explore the photon ring, shadow, and innermost stable circular orbit (ISCO) from a dynamic perspective.
 
-🔗 **Live Site:** [https://nikhiltomar2712.github.io/blackhole1/](https://nikhiltomar2712.github.io/blackhole1/)
+🔗 **Live Site:** [https://nikkisenpai27.github.io/blackhole1/](https://nikkisenpai27.github.io/blackhole1/)
 
 ---
 
@@ -26,7 +26,7 @@ A real-time, browser-based WebGL renderer that simulates the visual appearance o
 
 ## 🚀 Usage
 
-1. Open the [live site](https://nikhiltomar2712.github.io/blackhole1/) in a modern browser (Chrome, Firefox, Edge, Safari).
+1. Open the [live site](https://nikkisenpai27.github.io/blackhole1/) in a modern browser (Chrome, Firefox, Edge, Safari).
 2. **Drag** anywhere on the canvas to orbit the black hole.
 3. **Scroll** (desktop) or **pinch** (mobile) to change your distance from the event horizon.
 4. Watch the HUD update in real time as you move through spacetime.
@@ -73,7 +73,7 @@ Inspired by the visual legacy of *Interstellar* (2014), the Event Horizon Telesc
 
 ## 📬 Contact
 
-Created by **Nikhil Tomar**
-GitHub: [@nikhiltomar2712](https://github.com/nikhiltomar2712)
+Created by **Nikki Senpai**
+GitHub: [@nikhiltomar2712](https://github.com/nikkisenpai27)
 
 ---
